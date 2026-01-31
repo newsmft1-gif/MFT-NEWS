@@ -1,137 +1,143 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>MFT NEWS</title>
-<style>
-body {
-  margin:0;
-  font-family: Arial, sans-serif;
-  background:#f4f4f4;
-}
-header {
-  background:#0a0a23;
-  color:white;
-  padding:20px;
-  text-align:center;
-}
-nav {
-  background:#111;
-  padding:10px;
-  text-align:center;
-}
-nav a {
-  color:white;
-  margin:15px;
-  text-decoration:none;
-  font-weight:bold;
-}
-nav a:hover {
-  color:yellow;
-}
-.hero {
-  background:#004aad;
-  color:white;
-  padding:50px;
-  text-align:center;
-}
-.container {
-  padding:20px;
-}
-.news {
-  display:grid;
-  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
-  gap:15px;
-}
-.card {
-  background:white;
-  padding:15px;
-  border-radius:10px;
-  box-shadow:0 0 5px rgba(0,0,0,0.2);
-}
-footer {
-  background:#0a0a23;
-  color:white;
-  text-align:center;
-  padding:20px;
-}
-input, textarea {
-  width:100%;
-  padding:10px;
-  margin:5px 0;
-}
-button {
-  padding:10px 20px;
-  background:#004aad;
-  color:white;
-  border:none;
-  cursor:pointer;
-}
-button:hover {
-  background:green;
-}
-</style>
+  <meta charset="UTF-8">
+  <title>MFT NEWS - World & Political News</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+    header {
+      background: #0a1f44;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background: #111;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ffcc00;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1523995462485-3c7b9f4c6b4b') no-repeat center center/cover;
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .container {
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 20px;
+    }
+    .news-card {
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .news-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .news-card h3 {
+      padding: 10px;
+    }
+    .news-card p {
+      padding: 0 10px 10px;
+    }
+    footer {
+      background: #0a1f44;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    .contact {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+    }
+  </style>
 </head>
 <body>
 
 <header>
-<h1>MFT NEWS</h1>
-<p>World & Political News Platform</p>
+  <h1>MFT NEWS</h1>
+  <p>World & Political News Platform</p>
 </header>
 
 <nav>
-<a href="#home">Home</a>
-<a href="#news">News</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
+  <a href="#">Home</a>
+  <a href="#">World News</a>
+  <a href="#">Politics</a>
+  <a href="#">About</a>
+  <a href="#">Contact</a>
 </nav>
 
-<div class="hero" id="home">
-<h2>Welcome to MFT NEWS</h2>
-<p>Your trusted source for world and political news</p>
-</div>
+<section class="hero">
+  <h2>Breaking World & Political News</h2>
+  <p>Trusted news from Hargeisa, Somaliland</p>
+</section>
 
-<div class="container" id="news">
-<h2>Latest News</h2>
-<div class="news">
-<div class="card">
-<h3>Political News</h3>
-<p>The President of Somaliland addressed the nation regarding recent political developments...</p>
-</div>
+<div class="container">
 
-<div class="card">
-<h3>World News</h3>
-<p>The United Nations held an emergency meeting on global security issues...</p>
-</div>
+  <h2>Latest News</h2>
 
-<div class="card">
-<h3>Economy</h3>
-<p>Global oil prices changed today due to international market conditions...</p>
-</div>
-</div>
-</div>
+  <div class="news-grid">
+    <div class="news-card">
+      <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c">
+      <h3>Global Political Summit Held Today</h3>
+      <p>World leaders meet to discuss peace and development.</p>
+    </div>
 
-<div class="container" id="about">
-<h2>About MFT NEWS</h2>
-<p>MFT NEWS is an independent media platform dedicated to delivering accurate world and political news.</p>
-<p><strong>Head Office:</strong> Hargeisa, Somaliland</p>
-</div>
+    <div class="news-card">
+      <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e">
+      <h3>Somaliland Government Updates</h3>
+      <p>Latest political news from Hargeisa and beyond.</p>
+    </div>
 
-<div class="container" id="contact">
-<h2>Contact Us</h2>
-<p><strong>Email:</strong> newsmft1@gmail.com</p>
-<p><strong>Phone:</strong> 0637902057</p>
+    <div class="news-card">
+      <img src="https://images.unsplash.com/photo-1518611012118-f0c5d85c6c37">
+      <h3>International Relations News</h3>
+      <p>Important decisions shaping global politics.</p>
+    </div>
+  </div>
 
-<form>
-<input type="text" placeholder="Your Name" required>
-<input type="email" placeholder="Your Email" required>
-<textarea placeholder="Your Message"></textarea>
-<button type="submit">Send Message</button>
-</form>
+  <h2>About Us</h2>
+  <p>
+    MFT NEWS is an independent news website based in Hargeisa, Somaliland, 
+    providing world and political news updates.
+  </p>
+
+  <h2>Contact Us</h2>
+  <div class="contact">
+    <p><strong>Email:</strong> newsmft1@gmail.com</p>
+    <p><strong>Phone:</strong> 0637902057</p>
+    <p><strong>Location:</strong> Hargeisa, Somaliland</p>
+  </div>
+
 </div>
 
 <footer>
-<p>© 2026 MFT NEWS | Hargeisa, Somaliland</p>
+  <p>© 2026 MFT NEWS | All Rights Reserved</p>
 </footer>
 
 </body>
