@@ -1,21 +1,50 @@
-MIT License
-
-Copyright (c) 2026 newsmft1-gif
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MFT NEWS - Global News & Horn of Africa Journal</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f4f4; color: #333; }
+        header { background-color: #002147; color: white; text-align: center; padding: 40px 20px; border-bottom: 5px solid #cc0000; }
+        nav { background-color: #1a1a1a; padding: 15px; text-align: center; position: sticky; top: 0; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; text-transform: uppercase; font-size: 14px; }
+        .container { display: flex; max-width: 1200px; margin: 20px auto; gap: 20px; padding: 0 20px; }
+        .main-content { flex: 2; }
+        .sidebar { flex: 1; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .card { background: white; padding: 20px; margin-bottom: 20px; border-radius: 8px; border-top: 4px solid #cc0000; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h2 { color: #002147; }
+        .footer { text-align: center; padding: 20px; background: #002147; color: white; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>MFT NEWS</h1>
+        <p>Global News & Horn of Africa Journal</p>
+    </header>
+    <nav>
+        <a href="#">Home</a> <a href="#">Horn of Africa</a> <a href="#">World</a> <a href="#">Sports</a> <a href="#">Analysis</a> <a href="#">Opinion</a>
+    </nav>
+    <div class="container">
+        <div class="main-content">
+            <div class="card">
+                <h2 style="color: #cc0000;">| SPORTS</h2>
+                <h3>Major Football Updates and Regional Games</h3>
+                <p>Catch up on the latest sports developments from around the globe and local tournaments in Hargeisa.</p>
+            </div>
+            <div class="card">
+                <h2 style="color: #cc0000;">| ANALYSIS</h2>
+                <h3>Political Shifts in the Horn of Africa</h3>
+                <p>A deep dive into the recent geopolitical changes and their impact on regional stability.</p>
+            </div>
+        </div>
+        <div class="sidebar">
+            <h3>About MFT News</h3>
+            <p>MFT News is your reliable source for international breaking news and in-depth analysis from the Horn of Africa.</p>
+            <p><strong>Location:</strong> Hargeisa, Somaliland</p>
+            <p><strong>Email:</strong> newsmft1@gmail.com</p>
+        </div>
+    </div>
+    <div class="footer">&copy; 2026 MFT NEWS. All Rights Reserved.</div>
+</body>
+</html>
