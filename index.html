@@ -1,143 +1,90 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="so">
 <head>
-  <meta charset="UTF-8">
-  <title>MFT NEWS - World & Political News</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f4f4f4;
-    }
-    header {
-      background: #0a1f44;
-      color: white;
-      padding: 15px;
-      text-align: center;
-    }
-    nav {
-      background: #111;
-      padding: 10px;
-      text-align: center;
-    }
-    nav a {
-      color: white;
-      margin: 0 15px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    nav a:hover {
-      color: #ffcc00;
-    }
-    .hero {
-      background: url('https://images.unsplash.com/photo-1523995462485-3c7b9f4c6b4b') no-repeat center center/cover;
-      color: white;
-      padding: 80px 20px;
-      text-align: center;
-    }
-    .container {
-      padding: 20px;
-      max-width: 1200px;
-      margin: auto;
-    }
-    .news-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
-      gap: 20px;
-    }
-    .news-card {
-      background: white;
-      border-radius: 8px;
-      overflow: hidden;
-      box-shadow: 0 0 10px rgba(0,0,0,0.1);
-    }
-    .news-card img {
-      width: 100%;
-      height: 180px;
-      object-fit: cover;
-    }
-    .news-card h3 {
-      padding: 10px;
-    }
-    .news-card p {
-      padding: 0 10px 10px;
-    }
-    footer {
-      background: #0a1f44;
-      color: white;
-      text-align: center;
-      padding: 15px;
-      margin-top: 30px;
-    }
-    .contact {
-      background: #fff;
-      padding: 20px;
-      border-radius: 8px;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MFT NEWS - Global News & Horn of Africa Journal</title>
+    <style>
+        /* Guud ahaan muuqaalka */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background-color: #f0f2f5; color: #333; }
+        
+        /* Qaybta sare (Header) */
+        header { background-color: #002147; color: white; text-align: center; padding: 40px 20px; border-bottom: 8px solid #cc0000; }
+        header h1 { margin: 0; font-size: 50px; letter-spacing: 2px; text-transform: uppercase; }
+        header p { margin: 10px 0 0; font-size: 18px; font-style: italic; opacity: 0.9; }
+
+        /* Menu-ga (Navigation) */
+        nav { background-color: #1a1a1a; display: flex; justify-content: center; padding: 15px 0; position: sticky; top: 0; z-index: 1000; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; font-size: 14px; text-transform: uppercase; transition: 0.3s; }
+        nav a:hover { color: #cc0000; }
+
+        /* Qaabka bogga (Layout) */
+        .container { display: flex; max-width: 1200px; margin: 30px auto; gap: 25px; padding: 0 20px; }
+        .main-content { flex: 2; }
+        .sidebar { flex: 1; }
+
+        /* Kaararka wararka */
+        .card { background: white; padding: 25px; margin-bottom: 25px; border-radius: 12px; border-top: 5px solid #cc0000; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .category-title { color: #cc0000; font-weight: bold; font-size: 18px; margin-bottom: 10px; display: flex; align-items: center; }
+        .category-title::before { content: '|'; margin-right: 10px; font-size: 24px; }
+        
+        /* Qaybta ku saabsan (Sidebar) */
+        .about-box { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .info-item { background: #f8f9fa; padding: 15px; border-left: 4px solid #002147; margin-top: 15px; }
+
+        /* Mobile View */
+        @media (max-width: 768px) {
+            .container { flex-direction: column; }
+            header h1 { font-size: 35px; }
+        }
+    </style>
 </head>
 <body>
 
 <header>
-  <h1>MFT NEWS</h1>
-  <p>World & Political News Platform</p>
+    <h1>MFT NEWS</h1>
+    <p>Global News & Horn of Africa Journal</p>
 </header>
 
 <nav>
-  <a href="#">Home</a>
-  <a href="#">World News</a>
-  <a href="#">Politics</a>
-  <a href="#">About</a>
-  <a href="#">Contact</a>
+    <a href="#">Home</a>
+    <a href="#">Horn of Africa</a>
+    <a href="#">World</a>
+    <a href="#">Sports</a>
+    <a href="#">Analysis</a>
+    <a href="#">Opinion</a>
 </nav>
 
-<section class="hero">
-  <h2>Breaking World & Political News</h2>
-  <p>Trusted news from Hargeisa, Somaliland</p>
-</section>
-
 <div class="container">
+    <div class="main-content">
+        <div class="card">
+            <div class="category-title">SPORTS</div>
+            <h2>Major Football Updates and Regional Games</h2>
+            <p>Catch up on the latest sports developments from around the globe and local tournaments in Hargeisa. We bring you the most accurate scores and transfer news.</p>
+        </div>
 
-  <h2>Latest News</h2>
-
-  <div class="news-grid">
-    <div class="news-card">
-      <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c">
-      <h3>Global Political Summit Held Today</h3>
-      <p>World leaders meet to discuss peace and development.</p>
+        <div class="card">
+            <div class="category-title">ANALYSIS</div>
+            <h2>Political Shifts in the Horn of Africa</h2>
+            <p>A deep dive into the recent geopolitical changes and their impact on regional stability. Our experts break down what these changes mean for the future.</p>
+        </div>
     </div>
 
-    <div class="news-card">
-      <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e">
-      <h3>Somaliland Government Updates</h3>
-      <p>Latest political news from Hargeisa and beyond.</p>
+    <div class="sidebar">
+        <div class="about-box">
+            <h3>About MFT News</h3>
+            <p>MFT News is your reliable source for international breaking news and in-depth analysis from the Horn of Africa.</p>
+            
+            <div class="info-item">
+                <p><strong>Location:</strong> Hargeisa, Somaliland</p>
+                <p><strong>Email:</strong> newsmft1@gmail.com</p>
+            </div>
+        </div>
     </div>
-
-    <div class="news-card">
-      <img src="https://images.unsplash.com/photo-1518611012118-f0c5d85c6c37">
-      <h3>International Relations News</h3>
-      <p>Important decisions shaping global politics.</p>
-    </div>
-  </div>
-
-  <h2>About Us</h2>
-  <p>
-    MFT NEWS is an independent news website based in Hargeisa, Somaliland, 
-    providing world and political news updates.
-  </p>
-
-  <h2>Contact Us</h2>
-  <div class="contact">
-    <p><strong>Email:</strong> newsmft1@gmail.com</p>
-    <p><strong>Phone:</strong> 0637902057</p>
-    <p><strong>Location:</strong> Hargeisa, Somaliland</p>
-  </div>
-
 </div>
 
-<footer>
-  <p>© 2026 MFT NEWS | All Rights Reserved</p>
+<footer style="text-align: center; padding: 20px; color: #777; font-size: 14px;">
+    &copy; 2026 MFT NEWS. All Rights Reserved.
 </footer>
 
 </body>
